@@ -1,3 +1,4 @@
+
 # LeetCode Solutions
 
 A collection of my solutions to LeetCode problems, written in Python 3.
@@ -6,12 +7,12 @@ This repository documents my progress in developing problem-solving skills and s
 
 ## Solutions
 
-| # | Problem | Topic | Difficulty | Time | Space |
-|---|---|---|---|---|---|
-| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Stack | Easy | O(n) | O(n) |
-| 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Linked Lists | Easy | O(n + m) | O(1) |
-| 67 | [Add Binary](https://leetcode.com/problems/add-binary/) | Strings | Medium | O(n) | O(n) |
-| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Arrays | Easy | O(n) | O(1) |
+| # | Problem | Topic | Difficulty | Time | Space | Solution |
+|---|---|---|---|---|---|---|
+| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Stack | Easy | O(n) | O(n) | [Python](stacks/20-valid-parentheses.py) |
+| 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Linked Lists | Easy | O(n + m) | O(1) | [Python](linked-lists/21-merge-two-sorted-lists.py) |
+| 67 | [Add Binary](https://leetcode.com/problems/add-binary/) | Strings | Medium | O(n) | O(n) | [Python](arrays/67-add-binary.py) |
+| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Arrays | Easy | O(n) | O(1) | [Python](arrays/121-best-time-to-buy-and-sell-stock.py) |
 
 ## Languages
 
