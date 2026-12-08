@@ -14,6 +14,7 @@ This repository documents my progress in developing problem-solving skills and s
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Strings | Easy | O(n * m) | O(1) | [Python](strings/28-find-the-index-of-the-first-occurrence-in-a-string.py) |
 | 67 | [Add Binary](https://leetcode.com/problems/add-binary/) | Strings | Medium | O(n) | O(n) | [Python](arrays/67-add-binary.py) |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Arrays | Easy | O(n) | O(1) | [Python](arrays/121-best-time-to-buy-and-sell-stock.py) |
+| 190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | Bit Manipulation | Easy | O(1) | O(1) | [Python](bit-manipulation/190-reverse-bits.py) |
 
 ## Languages
 
