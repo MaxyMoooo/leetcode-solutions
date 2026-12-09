@@ -16,6 +16,7 @@ This repository documents my progress in developing problem-solving skills and s
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Arrays | Easy | O(n) | O(1) | [Python](arrays/121-best-time-to-buy-and-sell-stock.py) |
 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Arrays / Hash Table | Easy | O(n) | O(n) | [Python](arrays/136-single-number.py) |
 | 190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | Bit Manipulation | Easy | O(1) | O(1) | [Python](bit-manipulation/190-reverse-bits.py) |
+| 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Strings / Hash Table | Easy | O(n) | O(k) | [Python](strings/387-first-unique-character-in-a-string.py) |
 
 ## Languages
 
