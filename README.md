@@ -4,7 +4,7 @@ A collection of Python 3 solutions to LeetCode problems, focused on developing s
 
 This repository documents my progress through algorithmic challenges, with an emphasis on readable code, efficient approaches and time and space complexity analysis.
 
-**Profiles:** [LeetCode](https://leetcode.com/u/MaxyMoo/) | [GitHub](https://github.com/MaxyMoooo)
+**Profiles:** [LinkedIn](https://www.linkedin.com/in/max-tyler-beaumont/) | [GitHub](https://github.com/MaxyMoooo) | [LeetCode](https://leetcode.com/u/MaxyMoo/)
 
 ## Progress
 
