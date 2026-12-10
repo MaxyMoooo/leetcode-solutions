@@ -18,6 +18,7 @@ This repository documents my progress in developing problem-solving skills and s
 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Arrays / Hash Table | Easy | O(n) | O(n) | [Python](arrays/136-single-number.py) |
 | 190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | Bit Manipulation | Easy | O(1) | O(1) | [Python](bit-manipulation/190-reverse-bits.py) |
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Strings / Hash Table | Easy | O(n) | O(k) | [Python](strings/387-first-unique-character-in-a-string.py) |
+| 412 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Strings | Easy | O(n) | O(n) | [Python](strings/412-fizz-buzz.py) |
 
 ## Languages
 
