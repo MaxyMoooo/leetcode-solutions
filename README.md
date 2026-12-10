@@ -9,6 +9,7 @@ This repository documents my progress in developing problem-solving skills and s
 
 | # | Problem | Topic | Difficulty | Time | Space | Solution |
 |---|---|---|---|---|---|---|
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Arrays / Hash Table | Easy | O(n) | O(n) | [Python](arrays/1-two-sum.py) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Stack | Easy | O(n) | O(n) | [Python](stacks/20-valid-parentheses.py) |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Linked Lists | Easy | O(n + m) | O(1) | [Python](linked-lists/21-merge-two-sorted-lists.py) |
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Strings | Easy | O(n * m) | O(1) | [Python](strings/28-find-the-index-of-the-first-occurrence-in-a-string.py) |
