@@ -8,9 +8,9 @@ This repository documents my progress through algorithmic challenges, with an em
 
 ## Progress
 
-- **Problems solved:** 10
+- **Problems solved:** 11
 - **Language:** Python 3
-- **Difficulty:** 9 Easy, 1 Medium
+- **Difficulty:** 9 Easy, 2 Medium
 
 ## Solutions
 
@@ -26,6 +26,7 @@ This repository documents my progress through algorithmic challenges, with an em
 | 190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | Bit Manipulation | Easy | O(1) | O(1) | [Python](bit-manipulation/190-reverse-bits.py) |
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Strings / Hash Table | Easy | O(n) | O(k) | [Python](strings/387-first-unique-character-in-a-string.py) |
 | 412 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Strings | Easy | O(n) | O(n) | [Python](strings/412-fizz-buzz.py) |
+| 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Arrays / Hash Table | Medium | O(n + m) | O(n) | [Python](arrays/2295-replace-elements-in-an-array.py) |
 
 ## Topics Covered
 
